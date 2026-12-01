@@ -13,7 +13,7 @@ while learning Git and GitHub simultaneously.
 ## Learning Progress
 
 - [x] 01 - Fundamentals
-- [ ] 02 - Operators and Conditions
+- [x] 02 - Operators and Conditions
 - [ ] 03 - Loops and Strings
 - [ ] 04 - Arrays
 - [ ] 05 - Functions and Methods
@@ -26,7 +26,6 @@ while learning Git and GitHub simultaneously.
 - [ ] 12 - Real-world Projects
 
 ## Practical Exercises
-
 ### Chapter 01 - Fundamentals
 
 **Project:** E-commerce Product Management
@@ -39,6 +38,22 @@ Concepts practised:
 - Template literals
 - Type conversion
 - Inventory management
+
+### Chapter 02 - Operators and Conditions
+
+**Project:** Smart Checkout System
+
+Concepts practised:
+- Input validation
+- Logical and comparison operators
+- Short-circuit evaluation
+- Conditional statements
+- Boundary value testing
+- Ternary operator
+- DRY principle
+- Error handling
+- Inventory management
+- Currency formatting
 
 ## Learning Resources
 
