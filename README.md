@@ -15,7 +15,7 @@ while learning Git and GitHub simultaneously.
 - [x] 01 - Fundamentals
 - [x] 02 - Operators and Conditions
 - [x] 03 - Loops and Strings
-- [ ] 04 - Arrays
+- [x] 04 - Arrays
 - [ ] 05 - Functions and Methods
 - [ ] 06 - Objects
 - [ ] 07 - DOM Manipulation
@@ -103,6 +103,38 @@ Concepts practised:
 - Generating formatted shopping invoices.
 
 Status: Completed
+
+## Chapter 04 – Arrays
+
+### Concepts Covered
+
+- Array creation, accessing and modifying elements
+- Adding and removing elements using `push()`, `pop()`, `shift()` and `unshift()`
+- Array manipulation using `splice()` and `slice()`
+- Searching using `indexOf()`, `includes()`, `find()` and `findIndex()`
+- Array iteration and transformation using `forEach()` and `map()`
+- Filtering and aggregation using `filter()` and `reduce()`
+- Conditional checking using `some()` and `every()`
+- Numeric sorting using `sort()` and `reverse()`
+- Spread operator and object destructuring
+- Method chaining and callback functions
+- Immutability and performance optimization
+
+### Practical Exercises
+
+1. **Shopping Cart Management System** – Adding, removing, replacing and searching for products dynamically.
+2. **Student Marks Analytics System** – Calculating bonus marks, average, highest and lowest marks, and pass percentage.
+3. **Product Catalogue System** – Searching products, checking stock availability and validating prices.
+4. **Leaderboard System** – Sorting scores, generating rankings and identifying top performers efficiently.
+5. **Inventory Management System** – Managing product availability, calculating inventory value, applying discounts and identifying restocking requirements.
+
+### Key Learning Outcomes
+
+- Selecting appropriate array methods based on real-world requirements.
+- Working with arrays of objects efficiently.
+- Preserving original data while performing transformations.
+- Avoiding redundant calculations and unnecessary sorting.
+- Writing reusable, efficient and maintainable JavaScript code.
 
 ## Learning Resources
 
