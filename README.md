@@ -14,7 +14,7 @@ while learning Git and GitHub simultaneously.
 
 - [x] 01 - Fundamentals
 - [x] 02 - Operators and Conditions
-- [ ] 03 - Loops and Strings
+- [x] 03 - Loops and Strings
 - [ ] 04 - Arrays
 - [ ] 05 - Functions and Methods
 - [ ] 06 - Objects
@@ -26,11 +26,13 @@ while learning Git and GitHub simultaneously.
 - [ ] 12 - Real-world Projects
 
 ## Practical Exercises
+
 ### Chapter 01 - Fundamentals
 
 **Project:** E-commerce Product Management
 
 Concepts practised:
+
 - Variables and constants
 - Data types
 - Arithmetic operators
@@ -44,6 +46,7 @@ Concepts practised:
 **Project:** Smart Checkout System
 
 Concepts practised:
+
 - Input validation
 - Logical and comparison operators
 - Short-circuit evaluation
@@ -54,6 +57,52 @@ Concepts practised:
 - Error handling
 - Inventory management
 - Currency formatting
+
+## Chapter 03 - Loops and Strings
+
+### Concepts Practised
+
+- for, while, do...while and for...of loops
+- Nested loops
+- break and continue
+- String indexing
+- String methods
+- Character classification
+- Boolean flags and state tracking
+- Accumulator variables
+- Single-pass processing
+- String formatting
+- Time and space complexity
+
+### Practical Exercises
+
+1. Username Generator
+2. Password Strength Checker
+3. Product Search System
+4. Text Analytics System
+5. Shopping Cart Invoice Generator
+
+### String Methods Practised
+
+- trim()
+- toLowerCase()
+- includes()
+- slice()
+- padEnd()
+- repeat()
+- length (property)
+
+### Key Learnings
+
+- Choosing the appropriate loop for a requirement.
+- Avoiding off-by-one errors.
+- Understanding variable scope inside loops.
+- Preserving state across iterations.
+- Avoiding unnecessary traversals.
+- Handling empty inputs and consecutive spaces.
+- Generating formatted shopping invoices.
+
+Status: Completed
 
 ## Learning Resources
 
